@@ -1,0 +1,45 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeetingBooking.SharedKernel", "src\backend\sharedKernel\MeetingBooking.SharedKernel.csproj", "{A05FA846-118F-432A-AB15-2BB24528E9F4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeetingBooking.Domain", "src\backend\domain\MeetingBooking.Domain.csproj", "{857A7374-A286-48B2-8925-72CD06C418CA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeetingBooking.Application", "src\backend\application\MeetingBooking.Application.csproj", "{5E640E17-ADDA-4712-B75E-C048C452B33D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeetingBooking.Infrastructure", "src\backend\infrastructure\MeetingBooking.Infrastructure.csproj", "{78ED55C5-0396-4D26-83F3-5D2F1E18CEFC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MeetingBooking.Api", "src\backend\api\MeetingBooking.Api.csproj", "{914C5740-9117-40F0-9F56-07B62090A5D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A05FA846-118F-432A-AB15-2BB24528E9F4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A05FA846-118F-432A-AB15-2BB24528E9F4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A05FA846-118F-432A-AB15-2BB24528E9F4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A05FA846-118F-432A-AB15-2BB24528E9F4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{857A7374-A286-48B2-8925-72CD06C418CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{857A7374-A286-48B2-8925-72CD06C418CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{857A7374-A286-48B2-8925-72CD06C418CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{857A7374-A286-48B2-8925-72CD06C418CA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5E640E17-ADDA-4712-B75E-C048C452B33D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5E640E17-ADDA-4712-B75E-C048C452B33D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5E640E17-ADDA-4712-B75E-C048C452B33D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5E640E17-ADDA-4712-B75E-C048C452B33D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{78ED55C5-0396-4D26-83F3-5D2F1E18CEFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{78ED55C5-0396-4D26-83F3-5D2F1E18CEFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{78ED55C5-0396-4D26-83F3-5D2F1E18CEFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{78ED55C5-0396-4D26-83F3-5D2F1E18CEFC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{914C5740-9117-40F0-9F56-07B62090A5D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{914C5740-9117-40F0-9F56-07B62090A5D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{914C5740-9117-40F0-9F56-07B62090A5D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{914C5740-9117-40F0-9F56-07B62090A5D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

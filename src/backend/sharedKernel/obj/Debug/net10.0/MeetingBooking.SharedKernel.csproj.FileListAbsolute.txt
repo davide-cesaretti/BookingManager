@@ -1,0 +1,12 @@
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\bin\Debug\net10.0\MeetingBooking.SharedKernel.deps.json
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\bin\Debug\net10.0\MeetingBooking.SharedKernel.dll
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\bin\Debug\net10.0\MeetingBooking.SharedKernel.pdb
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\obj\Debug\net10.0\MeetingBooking.SharedKernel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\obj\Debug\net10.0\MeetingBooking.SharedKernel.AssemblyInfoInputs.cache
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\obj\Debug\net10.0\MeetingBooking.SharedKernel.AssemblyInfo.cs
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\obj\Debug\net10.0\MeetingBooking.SharedKernel.csproj.CoreCompileInputs.cache
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\obj\Debug\net10.0\MeetingBooking.SharedKernel.dll
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\obj\Debug\net10.0\refint\MeetingBooking.SharedKernel.dll
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\obj\Debug\net10.0\MeetingBooking.SharedKernel.pdb
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\obj\Debug\net10.0\ref\MeetingBooking.SharedKernel.dll
+C:\Users\david\Desktop\MeetingBooking\src\backend\sharedKernel\obj\Debug\net10.0\MeetingB.CCC33CF3.Up2Date

@@ -1,0 +1,17 @@
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\bin\Debug\net10.0\MeetingBooking.Application.deps.json
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\bin\Debug\net10.0\MeetingBooking.Application.dll
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\bin\Debug\net10.0\MeetingBooking.Application.pdb
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\bin\Debug\net10.0\MeetingBooking.Domain.dll
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\bin\Debug\net10.0\MeetingBooking.SharedKernel.dll
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\bin\Debug\net10.0\MeetingBooking.Domain.pdb
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\bin\Debug\net10.0\MeetingBooking.SharedKernel.pdb
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\obj\Debug\net10.0\MeetingBooking.Application.csproj.AssemblyReference.cache
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\obj\Debug\net10.0\MeetingBooking.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\obj\Debug\net10.0\MeetingBooking.Application.AssemblyInfoInputs.cache
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\obj\Debug\net10.0\MeetingBooking.Application.AssemblyInfo.cs
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\obj\Debug\net10.0\MeetingBooking.Application.csproj.CoreCompileInputs.cache
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\obj\Debug\net10.0\MeetingB.15645D95.Up2Date
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\obj\Debug\net10.0\MeetingBooking.Application.dll
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\obj\Debug\net10.0\refint\MeetingBooking.Application.dll
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\obj\Debug\net10.0\MeetingBooking.Application.pdb
+C:\Users\david\Desktop\MeetingBooking\src\backend\application\obj\Debug\net10.0\ref\MeetingBooking.Application.dll
